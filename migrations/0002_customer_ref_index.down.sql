@@ -1,0 +1,1 @@
+DROP INDEX ix_reservations_customer_ref;
